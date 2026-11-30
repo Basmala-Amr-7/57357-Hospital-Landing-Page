@@ -1,3 +1,4 @@
+
 # 57357 Hospital – Landing Page
 
 A static hospital landing page inspired by 57357 Children's Cancer Hospital, created as **Task 10** during the **Creativa Front-End Development Program**.
@@ -27,7 +28,7 @@ It focuses on practicing HTML page structure and CSS styling techniques.
 ## Project Structure
 
 ```text
-57357Hospital/
+57357-Hospital/
 │
 ├── index.html
 │
@@ -62,7 +63,10 @@ It focuses on practicing HTML page structure and CSS styling techniques.
 
 **Basmala Amr Elsayed**
 
-[GitHub Profile](https://github.com/Basmala-Amr-7)
+- GitHub: [Basmala-Amr-7](https://github.com/Basmala-Amr-7)
+- Project Repository: [57357 Hospital – Landing Page](https://github.com/Basmala-Amr-7/57357-Hospital-Landing-Page)
+- Live Demo: [Open Project](https://57357-hospital-landing-page.vercel.app/)
+- LinkedIn: [Basmala Amr](https://www.linkedin.com/in/basmala-amr-76aa8a37a/)
 
 ---
 
